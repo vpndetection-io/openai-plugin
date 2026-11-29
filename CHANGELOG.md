@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.2 - 2026-11-29
+
+### Fixes
+
+- check-ips and review-traffic: what a quota_exceeded lookup still holds ([`ed31603`](https://github.com/vpndetection-io/openai-plugin/commit/ed3160305336a551149ae081e65dab7d69317169))
+
 ## 1.5.1 - 2026-11-27
 
 ### Fixes
