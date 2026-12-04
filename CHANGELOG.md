@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.5.3 - 2026-12-04
+
+### Fixes
+
+- check-ips, review-traffic and the README: the free plan's quota ([`b250ca2`](https://github.com/vpndetection-io/openai-plugin/commit/b250ca2bfa83999b56d3dc2371714d9c10670a6b))
+
 ## 1.5.2 - 2026-11-29
 
 ### Fixes
