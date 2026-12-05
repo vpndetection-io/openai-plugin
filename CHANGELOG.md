@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.0 - 2026-12-05
+
+### Features
+
+- check-ips, review-traffic and the listing: ISP proxies ([`1a6e260`](https://github.com/vpndetection-io/openai-plugin/commit/1a6e2604e5f323f406c89a9c0f2712c7e317b092))
+
 ## 1.5.3 - 2026-12-04
 
 ### Fixes
