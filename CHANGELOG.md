@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.6.1 - 2026-12-21
+
+### Fixes
+
+- review-traffic: what each ISP proxy confidence means, medium included ([`351f57e`](https://github.com/vpndetection-io/openai-plugin/commit/351f57e90fa4ba75157bdebaf32d1ef6a099055d))
+
 ## 1.6.0 - 2026-12-05
 
 ### Features
