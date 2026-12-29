@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.2 - 2026-12-29
+
+### Fixes
+
+- Skills: say what a checked file left out, and read each cell for what it holds ([`fc2a5b0`](https://github.com/vpndetection-io/openai-plugin/commit/fc2a5b0cb752340acf247e5e732fb02d2764a9f5))
+- Skills: ask before a long list goes past the quota, since that can be billed ([`aa98c82`](https://github.com/vpndetection-io/openai-plugin/commit/aa98c8210f80f76a2eb991743f5baa8c37b39e0f))
+
 ## 1.7.1 - 2026-12-29
 
 ### Fixes
