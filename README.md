@@ -23,7 +23,7 @@ To disconnect Codex, run `codex mcp logout vpndetection`, or remove it under Con
 
 ## What's in it
 
-- The VPNDetection MCP server at `https://mcp.vpndetection.io/mcp`, with seven read-only tools: `lookup_ip`, `lookup_ips`, `my_entitlement`, `list_databases`, `database_metadata`, `database_checksum` and `list_downloads`.
+- The VPNDetection MCP server at `https://mcp.vpndetection.io/mcp`, with nine read-only tools: `lookup_ip`, `lookup_ips`, `check_file`, `lookup_provider`, `my_entitlement`, `list_databases`, `database_metadata`, `database_checksum` and `list_downloads`. ChatGPT draws a list it checked in the chat, and a tenth, `list_rows`, fetches the rest of it.
 - Four skills that say how to use them well:
   - `check-ips` checks one address or a list, and reads the result's `coverage` so a field your plan doesn't include is never reported as a "no".
   - `review-traffic` screens a signup, login or order export and keeps each verdict next to the record it came from.
@@ -38,7 +38,7 @@ To disconnect Codex, run `codex mcp logout vpndetection`, or remove it under Con
 
 ## What it sends
 
-The plugin runs nothing on your machine. ChatGPT or Codex sends the IP addresses and database IDs you ask about, and the user agent beside an address in what you share, to `https://mcp.vpndetection.io/mcp`, which calls the VPNDetection API with the key you picked and returns the answer. Each request is logged against that key as any API call is. Our privacy policy is at [vpndetection.io/privacy](https://vpndetection.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin), and questions go to support@vpndetection.io.
+The plugin runs nothing on your machine. ChatGPT or Codex sends the IP addresses, VPN services and database IDs you ask about, and the user agent beside an address in what you share, to `https://mcp.vpndetection.io/mcp`, which calls the VPNDetection API with the key you picked and returns the answer. If you have it check a file, the whole file goes there, its other columns too. We delete it as soon as it's read, and the checked copy within two days. Each request is logged against that key as any API call is. Our privacy policy is at [vpndetection.io/privacy](https://vpndetection.io/privacy?utm_source=readme&utm_medium=referral&utm_campaign=openai-plugin), and questions go to support@vpndetection.io.
 
 ## Other Libraries
 
