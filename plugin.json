@@ -17,7 +17,7 @@
       "interface": {
         "displayName": "VPNDetection",
         "shortDescription": "Detect VPNs, proxies and Tor",
-        "longDescription": "🔎 Ask whether an IP address is a VPN, a proxy or Tor, and get the answer right in your chat.\n\n🎯 What it checks\n• VPNs, and residential, datacenter, mobile, public and ISP proxies\n• Tor nodes, privacy relays and web gateways\n• Hosting providers and CDNs\n• Crawlers and other bots, and whose they are\n• Anycast, and mobile carrier and satellite space\n• SSH, mail, web and DNS servers answering on it, and BitTorrent clients seen on it\n• The provider's name, where your plan includes it\n\n📋 Made for real work\n• A whole list of addresses at once\n• A signup or order export, with each verdict kept next to its record\n• The plan and allowance behind your API key\n• Any VPNDetection database, and which ones your organization holds\n\n🔒 Your key stays yours\n• You sign in with your VPNDetection account and pick the API key it uses, and the key itself never reaches ChatGPT or Codex\n• Every tool is read-only\n• A field your plan doesn't include comes back marked as not covered, never as a no",
+        "longDescription": "🔎 Ask whether an IP address is a VPN, a proxy or Tor, and get the answer right in your chat.\n\n🎯 What it checks\n• VPNs, and residential, datacenter, mobile, public and ISP proxies\n• Tor nodes, privacy relays and web gateways\n• Hosting providers and CDNs\n• Crawlers and other bots, and whose they are\n• Anycast, and mobile carrier and satellite space\n• SSH, mail, web and DNS servers answering on it, and BitTorrent clients seen on it\n• The provider's name, where your plan includes it\n\n📋 Made for real work\n• A whole list of addresses at once\n• A signup or order export, with each verdict kept next to its record\n• The plan and quota behind your API key\n• Any VPNDetection database, and which ones your organization holds\n\n🔒 Your key stays yours\n• You sign in with your VPNDetection account and pick the API key it uses, and the key itself never reaches ChatGPT or Codex\n• Every tool is read-only\n• A field your plan doesn't include comes back marked as not covered, never as a no",
         "developerName": "VPNDetection",
         "category": "Security",
         "capabilities": ["Check IP addresses", "Screen signups and orders", "Look into databases"],
@@ -49,8 +49,8 @@
               "expected_behavior": "Makes one call for the whole list and returns a row per address saying what it is (VPN, proxy, Tor, hosting or nothing found), flagged addresses first."
             },
             {
-              "description": "Report the plan and allowance behind the key",
-              "prompt": "What plan is my API key on, and how much of its allowance is left?",
+              "description": "Report the plan and quota behind the key",
+              "prompt": "What plan is my API key on, and how much of its quota is left?",
               "tools_triggered": "my_entitlement",
               "expected_behavior": "Names the plan, the fields it returns, and the requests used and left in the current period."
             },
