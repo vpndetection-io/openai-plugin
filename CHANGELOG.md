@@ -2,6 +2,16 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.0 - 2026-12-29
+
+### Features
+
+- Skills: read a list answered short, and hand a file over whole ([`b6b240f`](https://github.com/vpndetection-io/openai-plugin/commit/b6b240f8ba41ab7ab189f1fc038139ad473145e2))
+
+### Fixes
+
+- review-traffic: say how much an ISP proxy weighs and how sure we are of it, and leave the decision to the reader ([`b6b240f`](https://github.com/vpndetection-io/openai-plugin/commit/b6b240f8ba41ab7ab189f1fc038139ad473145e2))
+
 ## 1.6.1 - 2026-12-21
 
 ### Fixes
