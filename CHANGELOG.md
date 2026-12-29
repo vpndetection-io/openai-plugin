@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.1 - 2026-12-29
+
+### Fixes
+
+- Call a plan's quota a quota in the listing and its review cases, as the pricing page does ([`8aaddce`](https://github.com/vpndetection-io/openai-plugin/commit/8aaddce089fd91cb8aa3d07b9cffdb37d8e65f4c))
+
 ## 1.7.0 - 2026-12-29
 
 ### Features
