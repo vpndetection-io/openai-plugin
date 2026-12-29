@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.4 - 2026-12-29
+
+### Fixes
+
+- Skills: count an address under every kind it is, not its first alone ([`c033697`](https://github.com/vpndetection-io/openai-plugin/commit/c033697112767bf67a94d0a0bd180dd7570b8b96))
+- Skills: say before a file goes that a free key has only 10 of its addresses checked ([`c033697`](https://github.com/vpndetection-io/openai-plugin/commit/c033697112767bf67a94d0a0bd180dd7570b8b96))
+
 ## 1.7.3 - 2026-12-29
 
 ### Fixes
