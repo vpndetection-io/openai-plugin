@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.3 - 2026-12-29
+
+### Fixes
+
+- Skills: ask before more than 50 lookups go past the quota, and tell a bot that only claims its name ([`53ec452`](https://github.com/vpndetection-io/openai-plugin/commit/53ec4527d2dd1afb932afbd81ea8b73a8bc91da8))
+
 ## 1.7.2 - 2026-12-29
 
 ### Fixes
