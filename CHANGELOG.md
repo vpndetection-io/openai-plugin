@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.5 - 2026-12-30
+
+### Fixes
+
+- Skills: say how many of a hosting or proxy count are privacy relays, and that a null `hard_limit` never stops answers ([`d36a7cd`](https://github.com/vpndetection-io/openai-plugin/commit/d36a7cdc26dc1f2628b991ba2d09be2270c336b5))
+- database-files: read `starts` before calling a license expired, since one can be yet to begin ([`d36a7cd`](https://github.com/vpndetection-io/openai-plugin/commit/d36a7cdc26dc1f2628b991ba2d09be2270c336b5))
+
 ## 1.7.4 - 2026-12-29
 
 ### Fixes
