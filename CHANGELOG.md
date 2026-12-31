@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.6 - 2026-12-31
+
+### Fixes
+
+- `check-ips` asks for a row for every address on its first call where a list is longer than 250, so its addresses aren't counted against your quota twice ([`7f53053`](https://github.com/vpndetection-io/openai-plugin/commit/7f5305359f72fb05a1e9ae3c8135b15fae734c75))
+- `check-ips` and `review-traffic` say when a count of relays is partial ([`7f53053`](https://github.com/vpndetection-io/openai-plugin/commit/7f5305359f72fb05a1e9ae3c8135b15fae734c75))
+- `review-traffic` calls a DNS server an open one only where it looks names up for anybody ([`7f53053`](https://github.com/vpndetection-io/openai-plugin/commit/7f5305359f72fb05a1e9ae3c8135b15fae734c75))
+- `database-files` says what sharing an Open database asks of you: the name, the license and a link to each ([`7f53053`](https://github.com/vpndetection-io/openai-plugin/commit/7f5305359f72fb05a1e9ae3c8135b15fae734c75))
+
 ## 1.7.5 - 2026-12-30
 
 ### Fixes
