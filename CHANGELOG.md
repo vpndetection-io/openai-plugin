@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.7 - 2027-01-01
+
+### Fixes
+
+- `check-ips` and `review-traffic` call a count of privacy relays partial only where flagged addresses were left out of the list ([`ab22b07`](https://github.com/vpndetection-io/openai-plugin/commit/ab22b07a9777cf8ce5e78e577f9ca9fa2a899e7c))
+- `review-traffic` asks for a row for every address on its first call where a list is longer than 250, and counts relays without looking the list up again, so your addresses aren't counted against your quota twice ([`ab22b07`](https://github.com/vpndetection-io/openai-plugin/commit/ab22b07a9777cf8ce5e78e577f9ca9fa2a899e7c))
+- `review-traffic` reads whether a DNS server looks names up for anybody from the full result of an address, since a list's rows don't say ([`ab22b07`](https://github.com/vpndetection-io/openai-plugin/commit/ab22b07a9777cf8ce5e78e577f9ca9fa2a899e7c))
+- `database-files` says what publishing a changed copy of an Open database, or something built on it, asks of you: the same license, and a note of what you changed ([`ab22b07`](https://github.com/vpndetection-io/openai-plugin/commit/ab22b07a9777cf8ce5e78e577f9ca9fa2a899e7c))
+
 ## 1.7.6 - 2026-12-31
 
 ### Fixes
