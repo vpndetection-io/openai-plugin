@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.7.8 - 2027-01-02
+
+### Fixes
+
+- `check-ips` and `review-traffic` say a bot's operator, and whether it's verified, come with a paid plan that includes bot details ([`e794e9e`](https://github.com/vpndetection-io/openai-plugin/commit/e794e9eb1d7a2feda2173c19dd1a2bf4cdfc6660))
+- `review-traffic` says which other details need a paid plan that includes them, such as an ISP proxy's confidence and the company that uses an address, and that the relay and Tor details, the reverse DNS name and the RPKI status come with any key ([`e794e9e`](https://github.com/vpndetection-io/openai-plugin/commit/e794e9eb1d7a2feda2173c19dd1a2bf4cdfc6660))
+
 ## 1.7.7 - 2027-01-01
 
 ### Fixes
